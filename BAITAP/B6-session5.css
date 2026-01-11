@@ -1,0 +1,24 @@
+*{
+    text-align: center;
+}
+
+.header{
+    background-color:  #e6f7ff;
+}
+
+h1,h2{
+    color: #1e90ff ;
+}
+
+.two{
+    font-size: larger;
+    line-height: 10px;
+}
+
+h2{
+    margin-bottom: 0px;
+}
+
+#one{
+    margin-top: 0;
+}

@@ -1,0 +1,30 @@
+*{
+    background-color: aliceblue;
+}
+.header{
+    background-color: rgb(0, 110, 255);
+    text-align: center;
+    color: white;
+}
+.header p{
+    font-style: italic;
+}
+.tieude{
+    color: rgb(0, 110, 255) ;
+}
+#one, #two{
+    color: blue;
+    font-style: italic;
+}
+li::marker {
+  content: "🦷 ";
+}
+#three{
+    color: red;
+    font-style: italic;
+}
+.footer{
+    background-color: rgb(0, 110, 255);
+    text-align: center;
+    color: white;
+}
